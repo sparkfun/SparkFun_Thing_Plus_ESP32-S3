@@ -6062,7 +6062,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SparkFun-RF:ESP32-S3-WROOM"
+		(symbol "SparkFun-RF:ESP32-S3-WROOM-N16R8_Narrow"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -6079,7 +6079,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "ESP32-S3-WROOM"
+			(property "Value" "ESP32-S3-WROOM-N16R8"
 				(at 1.27 48.26 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6090,7 +6090,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "SparkFun-RF:ESP32-S3-WROOM-1"
+			(property "Footprint" "SparkFun-RF:ESP32-S3-WROOM-1_Narrow"
 				(at 0 -54.61 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6156,7 +6156,7 @@
 					)
 				)
 			)
-			(symbol "ESP32-S3-WROOM_1_1"
+			(symbol "ESP32-S3-WROOM-N16R8_Narrow_1_1"
 				(rectangle
 					(start -12.7 46.99)
 					(end 12.7 -39.37)
@@ -8468,7 +8468,7 @@
 		(uuid "eb9a5bc9-029a-42c9-b86b-d637a7c1d450")
 	)
 	(junction
-		(at 35.56 142.24)
+		(at 35.56 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0363b376-2235-417b-9a93-0febc1ae1eb9")
@@ -8795,7 +8795,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 142.24) (xy 35.56 142.24)
+			(xy 36.83 137.16) (xy 35.56 137.16)
 		)
 		(stroke
 			(width 0)
@@ -8835,7 +8835,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 140.97) (xy 35.56 142.24)
+			(xy 35.56 135.89) (xy 35.56 137.16)
 		)
 		(stroke
 			(width 0)
@@ -9700,7 +9700,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 142.24) (xy 35.56 143.51)
+			(xy 35.56 137.16) (xy 35.56 138.43)
 		)
 		(stroke
 			(width 0)
@@ -9841,7 +9841,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 153.67) (xy 35.56 154.94)
+			(xy 35.56 148.59) (xy 35.56 149.86)
 		)
 		(stroke
 			(width 0)
@@ -10257,7 +10257,7 @@
 	)
 	(global_label "0{slash}STAT"
 		(shape input)
-		(at 35.56 140.97 90)
+		(at 35.56 135.89 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10267,7 +10267,7 @@
 		)
 		(uuid "212a9b30-775c-4569-af30-c12e1134ad61")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.56 127.583 90)
+			(at 35.56 122.503 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11578,7 +11578,7 @@
 	)
 	(symbol
 		(lib_id "SparkFun-Connector:TestPoint_1.0mm")
-		(at 36.83 142.24 270)
+		(at 36.83 137.16 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11589,7 +11589,7 @@
 		(fields_autoplaced yes)
 		(uuid "11fdcdd8-6b93-44f7-ad34-390ead7edff9")
 		(property "Reference" "TP2"
-			(at 41.91 142.24 90)
+			(at 41.91 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11600,7 +11600,7 @@
 			)
 		)
 		(property "Value" "1.0mm"
-			(at 33.02 142.24 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11611,7 +11611,7 @@
 			)
 		)
 		(property "Footprint" "SparkFun-Connector:TestPoint-1.0mm"
-			(at 30.48 142.24 0)
+			(at 30.48 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11622,7 +11622,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 29.21 142.24 0)
+			(at 29.21 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11633,7 +11633,7 @@
 			)
 		)
 		(property "Description" "Test Point"
-			(at 36.83 142.24 0)
+			(at 36.83 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12881,7 +12881,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMD_4.6x2.8mm_h2.5mm"
+		(property "Value" "RST"
 			(at 40.64 102.8699 90)
 			(hide yes)
 			(show_name no)
@@ -16957,7 +16957,7 @@
 	)
 	(symbol
 		(lib_id "SparkFun-Switch:SPST_Push_SMD_4.6x2.8mm_h2.5mm")
-		(at 35.56 148.59 270)
+		(at 35.56 143.51 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16968,7 +16968,8 @@
 		(fields_autoplaced yes)
 		(uuid "f1d47511-c0c2-4875-9b84-e19f5b5323d3")
 		(property "Reference" "SW1"
-			(at 39.37 147.3199 90)
+			(at 39.37 142.2399 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16978,9 +16979,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMD_4.6x2.8mm_h2.5mm"
-			(at 39.37 149.8599 90)
-			(hide yes)
+		(property "Value" "BOOT"
+			(at 39.37 143.5099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16991,7 +16991,7 @@
 			)
 		)
 		(property "Footprint" "SparkFun-Switch:Push_SMD_4.6x2.8mm_h2.5mm"
-			(at 30.48 148.59 0)
+			(at 30.48 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17002,7 +17002,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 148.59 0)
+			(at 25.4 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17013,7 +17013,7 @@
 			)
 		)
 		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 22.86 148.59 0)
+			(at 22.86 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17024,7 +17024,7 @@
 			)
 		)
 		(property "PROD_ID" "SWCH-15606"
-			(at 27.94 148.59 0)
+			(at 27.94 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17134,7 +17134,7 @@
 	)
 	(symbol
 		(lib_id "SparkFun-PowerSymbol:GND")
-		(at 35.56 154.94 0)
+		(at 35.56 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17144,7 +17144,7 @@
 		(dnp no)
 		(uuid "f4a6fe8f-5d12-4305-a0ed-d2fd6c32afc7")
 		(property "Reference" "#PWR0118"
-			(at 35.56 161.29 0)
+			(at 35.56 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17155,7 +17155,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 35.56 158.75 0)
+			(at 35.56 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17165,7 +17165,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 35.56 154.94 0)
+			(at 35.56 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17176,7 +17176,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 154.94 0)
+			(at 35.56 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17187,7 +17187,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 35.56 154.94 0)
+			(at 35.56 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17293,7 +17293,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SparkFun-RF:ESP32-S3-WROOM")
+		(lib_id "SparkFun-RF:ESP32-S3-WROOM-N16R8_Narrow")
 		(at 63.5 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -17315,7 +17315,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP32-S3-WROOM"
+		(property "Value" "ESP32-S3-WROOM-N16R8"
 			(at 65.6433 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17326,7 +17326,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SparkFun-RF:ESP32-S3-WROOM-1"
+		(property "Footprint" "SparkFun-RF:ESP32-S3-WROOM-1_Narrow"
 			(at 63.5 194.31 0)
 			(hide yes)
 			(show_name no)
